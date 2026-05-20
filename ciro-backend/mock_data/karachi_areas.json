@@ -1,0 +1,126 @@
+{
+  "areas": [
+    {
+      "name": "Clifton",
+      "lat": 24.8138,
+      "lng": 67.0300,
+      "zone": "South"
+    },
+    {
+      "name": "DHA Phase 2",
+      "lat": 24.7972,
+      "lng": 67.0686,
+      "zone": "South"
+    },
+    {
+      "name": "Gulshan-e-Iqbal",
+      "lat": 24.9215,
+      "lng": 67.0933,
+      "zone": "Central"
+    },
+    {
+      "name": "Saddar",
+      "lat": 24.8607,
+      "lng": 67.0104,
+      "zone": "Central"
+    },
+    {
+      "name": "Lyari",
+      "lat": 24.8671,
+      "lng": 66.9942,
+      "zone": "West"
+    },
+    {
+      "name": "Korangi",
+      "lat": 24.8230,
+      "lng": 67.1321,
+      "zone": "East"
+    },
+    {
+      "name": "Malir",
+      "lat": 24.8935,
+      "lng": 67.2057,
+      "zone": "East"
+    },
+    {
+      "name": "North Nazimabad",
+      "lat": 24.9442,
+      "lng": 67.0311,
+      "zone": "North"
+    },
+    {
+      "name": "Orangi Town",
+      "lat": 24.9480,
+      "lng": 66.9942,
+      "zone": "West"
+    },
+    {
+      "name": "Shahrae Faisal",
+      "lat": 24.8480,
+      "lng": 67.0647,
+      "zone": "Central"
+    }
+  ],
+  "emergency_services": [
+    {
+      "id": "ES001",
+      "name": "Rescue 1122 Clifton",
+      "type": "rescue",
+      "area": "Clifton",
+      "available": true
+    },
+    {
+      "id": "ES002",
+      "name": "Fire Brigade Saddar",
+      "type": "fire",
+      "area": "Saddar",
+      "available": true
+    },
+    {
+      "id": "ES003",
+      "name": "Edhi Ambulance DHA",
+      "type": "ambulance",
+      "area": "DHA Phase 2",
+      "available": true
+    },
+    {
+      "id": "ES004",
+      "name": "KWSB Flood Unit",
+      "type": "flood",
+      "area": "Gulshan-e-Iqbal",
+      "available": true
+    },
+    {
+      "id": "ES005",
+      "name": "Traffic Police Korangi",
+      "type": "traffic",
+      "area": "Korangi",
+      "available": true
+    }
+  ],
+  "alternate_routes": {
+    "Clifton": [
+      "Boat Basin Road",
+      "Khayaban-e-Ittehad",
+      "Korangi Road"
+    ],
+    "Saddar": [
+      "MA Jinnah Road",
+      "Shahrae Iraq",
+      "Bunder Road"
+    ],
+    "Lyari": [
+      "Mauripur Road",
+      "Manghopir Road"
+    ],
+    "Shahrae Faisal": [
+      "Korangi Road",
+      "University Road",
+      "Rashid Minhas Road"
+    ],
+    "Gulshan-e-Iqbal": [
+      "University Road",
+      "Abul Hasan Isfahani Road"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+    "current": {
+        "temperature": 38,
+        "humidity": 85,
+        "condition": "Heavy Rain",
+        "wind_speed": 45,
+        "rainfall_mm": 42,
+        "alert": "Urban Flooding Warning",
+        "alert_level": "HIGH",
+        "timestamp": "2024-08-15T14:30:00"
+    },
+    "forecast": [
+        {
+            "hour": "15:00",
+            "rainfall_mm": 15,
+            "condition": "Heavy Rain"
+        },
+        {
+            "hour": "16:00",
+            "rainfall_mm": 22,
+            "condition": "Thunderstorm"
+        },
+        {
+            "hour": "17:00",
+            "rainfall_mm": 8,
+            "condition": "Light Rain"
+        },
+        {
+            "hour": "18:00",
+            "rainfall_mm": 2,
+            "condition": "Cloudy"
+        }
+    ],
+    "scenarios": {
+        "flooding": {
+            "rainfall_mm": 42,
+            "condition": "Heavy Rain",
+            "alert_level": "HIGH"
+        },
+        "heatwave": {
+            "temperature": 47,
+            "condition": "Extreme Heat",
+            "alert_level": "CRITICAL"
+        },
+        "normal": {
+            "rainfall_mm": 0,
+            "condition": "Clear",
+            "alert_level": "LOW"
+        }
+    }
+}

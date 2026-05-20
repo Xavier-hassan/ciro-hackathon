@@ -1,0 +1,50 @@
+{
+    "hotspots": [
+        {
+            "area": "Clifton Underpass",
+            "congestion": 95,
+            "vehicles_stuck": 47,
+            "status": "BLOCKED"
+        },
+        {
+            "area": "Shahrae Faisal",
+            "congestion": 78,
+            "vehicles_stuck": 23,
+            "status": "HEAVY"
+        },
+        {
+            "area": "Lyari Expressway",
+            "congestion": 85,
+            "vehicles_stuck": 31,
+            "status": "HEAVY"
+        },
+        {
+            "area": "Korangi Road",
+            "congestion": 30,
+            "vehicles_stuck": 0,
+            "status": "CLEAR"
+        },
+        {
+            "area": "University Road",
+            "congestion": 25,
+            "vehicles_stuck": 0,
+            "status": "CLEAR"
+        }
+    ],
+    "incidents": [
+        {
+            "id": "INC001",
+            "type": "flooding",
+            "area": "Clifton Underpass",
+            "reported_at": "14:15",
+            "verified": true
+        },
+        {
+            "id": "INC002",
+            "type": "congestion",
+            "area": "Shahrae Faisal",
+            "reported_at": "14:22",
+            "verified": true
+        }
+    ]
+}
